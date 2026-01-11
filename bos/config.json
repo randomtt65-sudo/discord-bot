@@ -1,0 +1,4 @@
+{
+  "LOG_CHANNEL_ID": "YOUR_MOD_LOG_CHANNEL_ID_HERE",
+  "STATS_FILE": "src/data/staffStats.json"
+}
